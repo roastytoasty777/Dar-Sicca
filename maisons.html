@@ -5,157 +5,291 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dar Sicca - Maisons</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <a href="index.html">Dar Sicca</a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="maisons.html">Maisons</a></li>
-                <li><a href="reservation.html">Réserver</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Dar Sicca</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="maisons.html">Maisons</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-vert" href="reservation.html">Réserver</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
-    <main>
+    <main class="container py-5">
         <h1>Nos six maisons</h1>
-        <p>Montagne, forêt ou mer : le petit-déjeuner est toujours compris.</p>
-        <div>
+        <p class="fs-5 text-secondary">Montagne, forêt ou mer : le petit-déjeuner est toujours compris.</p>
+        <div class="alert alert-warning alert-dismissible fade show my-4" role="alert">
             <strong>Offre d'hiver :</strong> la troisième nuit est à moitié prix jusqu'à fin février.
+            <button class="btn-close" type="button" data-bs-dismiss="alert" aria-label="Fermer"></button>
         </div>
-        <div class="maisons">
-            <div class="maison">
-                <img src="images/maison-1.svg" alt="Dar Kasbah">
-                <h2>Dar Kasbah</h2>
-                <p>Le Kef, 4 personnes</p>
-                <p><strong>120 DT</strong> / nuit</p>
-                <button type="button">Voir les détails</button>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/maison-1.svg" alt="Dar Kasbah">
+                    <div class="card-body">
+                        <h2 class="card-title fs-4">Dar Kasbah</h2>
+                        <p class="card-text text-secondary mb-1">Le Kef, 4 personnes</p>
+                        <p><strong class="fs-5">120 DT</strong> / nuit</p>
+                        <button class="btn btn-contour w-100" type="button" data-bs-toggle="modal" data-bs-target="#detail-kasbah">Voir les détails</button>
+                    </div>
+                </div>
             </div>
-            <div class="maison">
-                <img src="images/maison-2.svg" alt="La Pinède">
-                <h2>La Pinède</h2>
-                <p>Aïn Draham, 6 personnes</p>
-                <p><strong>150 DT</strong> / nuit</p>
-                <button type="button">Voir les détails</button>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/maison-2.svg" alt="La Pinède">
+                    <div class="card-body">
+                        <h2 class="card-title fs-4">La Pinède</h2>
+                        <p class="card-text text-secondary mb-1">Aïn Draham, 6 personnes</p>
+                        <p><strong class="fs-5">150 DT</strong> / nuit</p>
+                        <button class="btn btn-contour w-100" type="button" data-bs-toggle="modal" data-bs-target="#detail-pinede">Voir les détails</button>
+                    </div>
+                </div>
             </div>
-            <div class="maison">
-                <img src="images/maison-3.svg" alt="Dar El Morjane">
-                <h2>Dar El Morjane</h2>
-                <p>Tabarka, 5 personnes</p>
-                <p><strong>180 DT</strong> / nuit</p>
-                <button type="button">Voir les détails</button>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/maison-3.svg" alt="Dar El Morjane">
+                    <div class="card-body">
+                        <h2 class="card-title fs-4">Dar El Morjane</h2>
+                        <p class="card-text text-secondary mb-1">Tabarka, 5 personnes</p>
+                        <p><strong class="fs-5">180 DT</strong> / nuit</p>
+                        <button class="btn btn-contour w-100" type="button" data-bs-toggle="modal" data-bs-target="#detail-morjane">Voir les détails</button>
+                    </div>
+                </div>
             </div>
-            <div class="maison">
-                <img src="images/maison-4.svg" alt="Dar Zitouna">
-                <h2>Dar Zitouna</h2>
-                <p>Téboursouk, 4 personnes</p>
-                <p><strong>95 DT</strong> / nuit</p>
-                <button type="button">Voir les détails</button>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/maison-4.svg" alt="Dar Zitouna">
+                    <div class="card-body">
+                        <h2 class="card-title fs-4">Dar Zitouna</h2>
+                        <p class="card-text text-secondary mb-1">Téboursouk, 4 personnes</p>
+                        <p><strong class="fs-5">95 DT</strong> / nuit</p>
+                        <button class="btn btn-contour w-100" type="button" data-bs-toggle="modal" data-bs-target="#detail-zitouna">Voir les détails</button>
+                    </div>
+                </div>
             </div>
-            <div class="maison">
-                <img src="images/maison-5.svg" alt="Dar Jugurtha">
-                <h2>Dar Jugurtha</h2>
-                <p>Kalaat Senan, 3 personnes</p>
-                <p><strong>90 DT</strong> / nuit</p>
-                <button type="button">Voir les détails</button>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/maison-5.svg" alt="Dar Jugurtha">
+                    <div class="card-body">
+                        <h2 class="card-title fs-4">Dar Jugurtha</h2>
+                        <p class="card-text text-secondary mb-1">Kalaat Senan, 3 personnes</p>
+                        <p><strong class="fs-5">90 DT</strong> / nuit</p>
+                        <button class="btn btn-contour w-100" type="button" data-bs-toggle="modal" data-bs-target="#detail-jugurtha">Voir les détails</button>
+                    </div>
+                </div>
             </div>
-            <div class="maison">
-                <img src="images/maison-6.svg" alt="Dar El Oued">
-                <h2>Dar El Oued</h2>
-                <p>Béja, 8 personnes</p>
-                <p><strong>160 DT</strong> / nuit</p>
-                <button type="button">Voir les détails</button>
-            </div>
-        </div>
-        <div class="details">
-            <div id="detail-kasbah">
-                <h2>Dar Kasbah</h2>
-                <img src="images/maison-1.svg" alt="Dar Kasbah">
-                <p>Une maison blanche à porte bleue dans la médina du Kef, à quelques pas de la kasbah.</p>
-                <ul>
-                    <li>4 personnes, 2 chambres</li>
-                    <li>Patio et terrasse avec vue</li>
-                    <li>Petit-déjeuner compris</li>
-                    <li>Wi-Fi et chauffage</li>
-                </ul>
-                <p><strong>120 DT</strong> / nuit</p>
-                <a href="reservation.html">Réserver cette maison</a>
-            </div>
-            <div id="detail-pinede">
-                <h2>La Pinède</h2>
-                <img src="images/maison-2.svg" alt="La Pinède">
-                <p>Une maison à toit rouge au milieu des pins, idéale en hiver.</p>
-                <ul>
-                    <li>6 personnes, 3 chambres</li>
-                    <li>Grande cheminée</li>
-                    <li>Petit-déjeuner compris</li>
-                    <li>Wi-Fi et chauffage</li>
-                </ul>
-                <p><strong>150 DT</strong> / nuit</p>
-                <a href="reservation.html">Réserver cette maison</a>
-            </div>
-            <div id="detail-morjane">
-                <h2>Dar El Morjane</h2>
-                <img src="images/maison-3.svg" alt="Dar El Morjane">
-                <p>Une maison blanche face à la mer, à deux pas de la plage.</p>
-                <ul>
-                    <li>5 personnes, 2 chambres</li>
-                    <li>Terrasse avec vue sur la mer</li>
-                    <li>Petit-déjeuner compris</li>
-                    <li>Wi-Fi et chauffage</li>
-                </ul>
-                <p><strong>180 DT</strong> / nuit</p>
-                <a href="reservation.html">Réserver cette maison</a>
-            </div>
-            <div id="detail-zitouna">
-                <h2>Dar Zitouna</h2>
-                <img src="images/maison-4.svg" alt="Dar Zitouna">
-                <p>Une maison en pierre entourée d'oliviers, tout près de Dougga.</p>
-                <ul>
-                    <li>4 personnes, 2 chambres</li>
-                    <li>Jardin d'oliviers</li>
-                    <li>Petit-déjeuner compris</li>
-                    <li>Wi-Fi et chauffage</li>
-                </ul>
-                <p><strong>95 DT</strong> / nuit</p>
-                <a href="reservation.html">Réserver cette maison</a>
-            </div>
-            <div id="detail-jugurtha">
-                <h2>Dar Jugurtha</h2>
-                <img src="images/maison-5.svg" alt="Dar Jugurtha">
-                <p>Une petite maison au pied de la Table de Jugurtha.</p>
-                <ul>
-                    <li>3 personnes, 1 chambre</li>
-                    <li>Vue sur le plateau</li>
-                    <li>Petit-déjeuner compris</li>
-                    <li>Wi-Fi et chauffage</li>
-                </ul>
-                <p><strong>90 DT</strong> / nuit</p>
-                <a href="reservation.html">Réserver cette maison</a>
-            </div>
-            <div id="detail-oued">
-                <h2>Dar El Oued</h2>
-                <img src="images/maison-6.svg" alt="Dar El Oued">
-                <p>Une grande maison de campagne pour les familles.</p>
-                <ul>
-                    <li>8 personnes, 4 chambres</li>
-                    <li>Grand jardin</li>
-                    <li>Petit-déjeuner compris</li>
-                    <li>Wi-Fi et chauffage</li>
-                </ul>
-                <p><strong>160 DT</strong> / nuit</p>
-                <a href="reservation.html">Réserver cette maison</a>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img class="card-img-top" src="images/maison-6.svg" alt="Dar El Oued">
+                    <div class="card-body">
+                        <h2 class="card-title fs-4">Dar El Oued</h2>
+                        <p class="card-text text-secondary mb-1">Béja, 8 personnes</p>
+                        <p><strong class="fs-5">160 DT</strong> / nuit</p>
+                        <button class="btn btn-contour w-100" type="button" data-bs-toggle="modal" data-bs-target="#detail-oued">Voir les détails</button>
+                    </div>
+                </div>
             </div>
         </div>
-    </main>
-    <footer>
-        <p><strong>Dar Sicca</strong></p>
-        <p>Maisons d'hôtes du Nord-Ouest tunisien</p>
-        <a href="index.html">Accueil</a>
-        <a href="maisons.html">Maisons</a>
-        <a href="reservation.html">Réserver</a>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+        <div class="modal fade" id="detail-kasbah" tabindex="-1" aria-labelledby="titre-kasbah" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-3" id="titre-kasbah">Dar Kasbah</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <img class="w-100" src="images/maison-1.svg" alt="Dar Kasbah">
+                            </div>
+                            <div class="col-md-6">
+                                <p>Une maison blanche à porte bleue dans la médina du Kef, à quelques pas de la kasbah.</p>
+                                <ul>
+                                    <li>4 personnes, 2 chambres</li>
+                                    <li>Patio et terrasse avec vue</li>
+                                    <li>Petit-déjeuner compris</li>
+                                    <li>Wi-Fi et chauffage</li>
+                                </ul>
+                                <p class="mb-0"><strong class="fs-4">120 DT</strong> / nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-contour" type="button" data-bs-dismiss="modal">Fermer</button>
+                        <a class="btn btn-jaune" href="reservation.html">Réserver cette maison</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="detail-pinede" tabindex="-1" aria-labelledby="titre-pinede" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-3" id="titre-pinede">La Pinède</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <img class="w-100" src="images/maison-2.svg" alt="La Pinède">
+                            </div>
+                            <div class="col-md-6">
+                                <p>Une maison à toit rouge au milieu des pins, idéale en hiver.</p>
+                                <ul>
+                                    <li>6 personnes, 3 chambres</li>
+                                    <li>Grande cheminée</li>
+                                    <li>Petit-déjeuner compris</li>
+                                    <li>Wi-Fi et chauffage</li>
+                                </ul>
+                                <p class="mb-0"><strong class="fs-4">150 DT</strong> / nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-contour" type="button" data-bs-dismiss="modal">Fermer</button>
+                        <a class="btn btn-jaune" href="reservation.html">Réserver cette maison</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="detail-morjane" tabindex="-1" aria-labelledby="titre-morjane" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-3" id="titre-morjane">Dar El Morjane</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <img class="w-100" src="images/maison-3.svg" alt="Dar El Morjane">
+                            </div>
+                            <div class="col-md-6">
+                                <p>Une maison blanche face à la mer, à deux pas de la plage.</p>
+                                <ul>
+                                    <li>5 personnes, 2 chambres</li>
+                                    <li>Terrasse avec vue sur la mer</li>
+                                    <li>Petit-déjeuner compris</li>
+                                    <li>Wi-Fi et chauffage</li>
+                                </ul>
+                                <p class="mb-0"><strong class="fs-4">180 DT</strong> / nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-contour" type="button" data-bs-dismiss="modal">Fermer</button>
+                        <a class="btn btn-jaune" href="reservation.html">Réserver cette maison</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="detail-zitouna" tabindex="-1" aria-labelledby="titre-zitouna" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-3" id="titre-zitouna">Dar Zitouna</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <img class="w-100" src="images/maison-4.svg" alt="Dar Zitouna">
+                            </div>
+                            <div class="col-md-6">
+                                <p>Une maison en pierre entourée d'oliviers, tout près de Dougga.</p>
+                                <ul>
+                                    <li>4 personnes, 2 chambres</li>
+                                    <li>Jardin d'oliviers</li>
+                                    <li>Petit-déjeuner compris</li>
+                                    <li>Wi-Fi et chauffage</li>
+                                </ul>
+                                <p class="mb-0"><strong class="fs-4">95 DT</strong> / nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-contour" type="button" data-bs-dismiss="modal">Fermer</button>
+                        <a class="btn btn-jaune" href="reservation.html">Réserver cette maison</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="detail-jugurtha" tabindex="-1" aria-labelledby="titre-jugurtha" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-3" id="titre-jugurtha">Dar Jugurtha</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <img class="w-100" src="images/maison-5.svg" alt="Dar Jugurtha">
+                            </div>
+                            <div class="col-md-6">
+                                <p>Une petite maison au pied de la Table de Jugurtha.</p>
+                                <ul>
+                                    <li>3 personnes, 1 chambre</li>
+                                    <li>Vue sur le plateau</li>
+                                    <li>Petit-déjeuner compris</li>
+                                    <li>Wi-Fi et chauffage</li>
+                                </ul>
+                                <p class="mb-0"><strong class="fs-4">90 DT</strong> / nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-contour" type="button" data-bs-dismiss="modal">Fermer</button>
+                        <a class="btn btn-jaune" href="reservation.html">Réserver cette maison</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="detail-oued" tabindex="-1" aria-labelledby="titre-oued" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-3" id="titre-oued">Dar El Oued</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <img class="w-100" src="images/maison-6.svg" alt="Dar El Oued">
+                            </div>
+                            <div class="col-md-6">
+                                <p>Une grande maison de campagne pour les familles.</p>
+                                <ul>
+                                    <li>8 personnes, 4 chambres</li>
+                                    <li>Grand jardin</li>
+                                    <li>Petit-déjeuner compris</li>
+                                    <li>Wi-Fi et chauffage</li>
+                                </ul>
+                                <p class="mb-0"><strong class="fs-4">160 DT</strong> / nuit</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-contour" type="button" data-bs-dismiss="modal">Fermer</button>
+                        <a class="btn btn-jaune" href="reservation.html">Réserver cette maison</a>
+                    </div>
+                </div>
+            </div>
+        </div>
