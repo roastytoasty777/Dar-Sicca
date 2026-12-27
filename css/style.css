@@ -1,0 +1,153 @@
+:root {
+    --vert: #1F4D3A;
+    --vert-fonce: #143528;
+    --vert-pale: #EAF2EE;
+    --jaune: #F2B632;
+    --bordure: #DCE4E4;
+}
+body {
+    font-family: 'Figtree', sans-serif;
+    font-size: 17px;
+    color: #1D2B26;
+}
+h1, h2, h3, .navbar-brand {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 700;
+}
+h1, h2 {
+    color: var(--vert);
+}
+h1 {
+    font-size: 48px;
+}
+.navbar {
+    border-bottom: 1px solid var(--bordure);
+}
+.navbar-brand {
+    font-size: 26px;
+    color: var(--vert);
+}
+.nav-link.active {
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--jaune);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+}
+.btn {
+    padding: 10px 22px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+.btn-vert, .btn-vert:hover {
+    color: white;
+    background-color: var(--vert);
+}
+.btn-jaune, .btn-jaune:hover {
+    color: var(--vert-fonce);
+    background-color: var(--jaune);
+}
+.btn-contour {
+    color: var(--vert);
+    background-color: white;
+    border: 2px solid var(--vert);
+}
+.btn-vert:hover, .btn-jaune:hover {
+    filter: brightness(0.92);
+}
+.btn-contour:hover {
+    color: white;
+    background-color: var(--vert);
+}
+.card {
+    border-color: var(--bordure);
+    border-radius: 12px;
+    overflow: hidden;
+}
+footer {
+    color: white;
+    background-color: var(--vert-fonce);
+}
+footer a {
+    color: white;
+}
+.jumbotron {
+    min-height: 600px;
+    padding: 84px 0;
+    background-image: url("../images/accueil.svg");
+    background-size: cover;
+    background-position: right center;
+}
+.jumbotron h1 {
+    max-width: 540px;
+    font-size: 58px;
+    color: var(--vert-fonce);
+}
+.jumbotron p {
+    max-width: 440px;
+    font-size: 20px;
+    color: var(--vert-fonce);
+}
+.lien-vert {
+    font-weight: 600;
+    color: var(--vert);
+}
+#region {
+    background-color: var(--vert-pale);
+}
+.carousel {
+    border-radius: 12px;
+    overflow: hidden;
+}
+.carousel-item img {
+    height: 440px;
+    object-fit: cover;
+}
+.legende {
+    padding: 20px 28px 44px;
+    color: white;
+    background-color: var(--vert);
+}
+.carousel-indicators .active {
+    background-color: var(--jaune);
+}
+.carousel-control-prev, .carousel-control-next {
+    opacity: 1;
+}
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    width: 48px;
+    height: 48px;
+    background-color: var(--vert);
+    background-size: 50%;
+    border-radius: 50%;
+}
+.modal-content {
+    border-radius: 12px;
+}
+.modal-body img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.form-label {
+    font-weight: 600;
+}
+.form-control, .form-select {
+    min-height: 48px;
+    border-color: #7C8C86;
+}
+@media (max-width: 767px) {
+    h1, .jumbotron h1 {
+        font-size: 38px;
+    }
+    .jumbotron {
+        padding: 40px 0 300px;
+        background-color: #BFE0E6;
+        background-size: auto 300px;
+        background-position: 85% bottom;
+        background-repeat: no-repeat;
+    }
+    .carousel-item img {
+        height: 240px;
+    }
+}
